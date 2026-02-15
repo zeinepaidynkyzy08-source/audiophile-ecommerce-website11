@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Speakers - Audiophile</title>
+</head>
+<body data-page="speakers">
+  <header>
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; padding: var(--space-lg) 0;">
+      <div class="logo">Audiophile</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="headphones.html">Headphones</a>
+        <a href="speakers.html">Speakers</a>
+        <a href="earphones.html">Earphones</a>
+      </nav>
+      <div style="display: flex; gap: var(--space-lg); align-items: center;">
+        <button class="nav-toggle"><span></span></button>
+        <div class="cart-icon">
+          <img src="assets/shared/desktop/icon-cart.svg">
+          <div class="cart-count" style="display: none;">0</div>
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="headphones.html">Headphones</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="earphones.html">Earphones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="cart-modal">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>Cart</h2>
+        <button class="cart-remove-all" onclick="clearCart()">Remove All</button>
+      </div>
+      <div class="cart-items"><div class="cart-empty">Your cart is empty</div></div>
+      <div class="cart-footer">
+        <div class="cart-summary">
+          <span class="cart-summary-label">Total</span>
+          <span class="cart-summary-value">$0</span>
+        </div>
+        <a href="checkout.html" class="btn btn-primary cart-checkout">Checkout</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="category-page-hero">
+    <h1>Speakers</h1>
+  </section>
+
+  <section class="container">
+    <div class="category-products"></div>
+  </section>
+
+  <section class="container">
+    <div class="categories"></div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">Audiophile</div>
+          <p class="footer-description">Audiophile is an all in one stop to fulfill your audio needs.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="headphones.html">Headphones</a>
+          <a href="speakers.html">Speakers</a>
+          <a href="earphones.html">Earphones</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright 2021. All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
